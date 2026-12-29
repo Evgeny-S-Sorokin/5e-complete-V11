@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "purpose": "Technical manifest delta only; not a stand-alone module or a complete migration.",
+  "moduleId": "5e-complete",
+  "sourceRevision": "0e2be4983a4744915948a392bfeacf6fae81fd26",
+  "sourceVersion": "0.3.3",
+  "stagedVersion": "0.3.3-v14.5",
+  "changedTopLevelFields": [
+    "compatibility",
+    "download",
+    "flags",
+    "manifest",
+    "packs",
+    "relationships",
+    "title",
+    "url",
+    "version"
+  ],
+  "compatibility": {
+    "maximum": "14",
+    "minimum": "14.371",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "compatibility": {
+          "minimum": "6.1.2",
+          "verified": "6.1.2"
+        },
+        "type": "system"
+      }
+    ]
+  },
+  "packPathChanges": [
+    {
+      "name": "5e-creatures",
+      "oldPath": "packs/5e-creatures.db",
+      "newPath": "packs/5e-creatures",
+      "type": "Actor",
+      "newPack": false
+    },
+    {
+      "name": "5e-backgrounds",
+      "oldPath": "packs/5e-backgrounds.db",
+      "newPath": "packs/5e-backgrounds",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-background-features",
+      "oldPath": "packs/5e-background-features.db",
+      "newPath": "packs/5e-background-features",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-classes",
+      "oldPath": "packs/5e-classes.db",
+      "newPath": "packs/5e-classes",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-class-features",
+      "oldPath": "packs/5e-class-features.db",
+      "newPath": "packs/5e-class-features",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-creature-abilities",
+      "oldPath": "packs/5e-creature-abilities.db",
+      "newPath": "packs/5e-creature-abilities",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-feats",
+      "oldPath": "packs/5e-feats.db",
+      "newPath": "packs/5e-feats",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-items",
+      "oldPath": "packs/5e-items.db",
+      "newPath": "packs/5e-items",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-races",
+      "oldPath": "packs/5e-races.db",
+      "newPath": "packs/5e-races",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-racial-features",
+      "oldPath": "packs/5e-racial-features.db",
+      "newPath": "packs/5e-racial-features",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-spells",
+      "oldPath": "packs/5e-spells.db",
+      "newPath": "packs/5e-spells",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-subclasses",
+      "oldPath": "packs/5e-subclasses.db",
+      "newPath": "packs/5e-subclasses",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-journals",
+      "oldPath": "packs/5e-journals.db",
+      "newPath": "packs/5e-journals",
+      "type": "JournalEntry",
+      "newPack": false
+    },
+    {
+      "name": "5e-macros",
+      "oldPath": "packs/5e-macros.db",
+      "newPath": "packs/5e-macros",
+      "type": "Macro",
+      "newPack": false
+    },
+    {
+      "name": "5e-roll-tables",
+      "oldPath": "packs/5e-roll-tables.db",
+      "newPath": "packs/5e-roll-tables",
+      "type": "RollTable",
+      "newPack": false
+    },
+    {
+      "name": "5e-trade-goods",
+      "oldPath": "packs/5e-trade-goods.db",
+      "newPath": "packs/5e-trade-goods",
+      "type": "Item",
+      "newPack": false
+    },
+    {
+      "name": "5e-species-2014",
+      "oldPath": null,
+      "newPath": "packs/5e-species-2014",
+      "type": "Item",
+      "newPack": true
+    },
+    {
+      "name": "5e-species-pre2024",
+      "oldPath": null,
+      "newPath": "packs/5e-species-pre2024",
+      "type": "Item",
+      "newPack": true
+    }
+  ],
+  "packNamesRemoved": [],
+  "publicationScope": "No game rule text, compendium data, credentials, world or user settings; pack migration must be done using authorized local source."
+}

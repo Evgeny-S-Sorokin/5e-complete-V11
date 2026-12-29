@@ -1,0 +1,9 @@
+# Publication allowlist: this directory only
+/local-only/
+*.db
+*.ldb
+*.log
+MANIFEST-[0-9]*
+CURRENT
+LOCK
+/transfer-manifest.json
